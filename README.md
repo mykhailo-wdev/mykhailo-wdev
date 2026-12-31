@@ -33,38 +33,36 @@
 
 ## Selected projects
 
+### [Music App](https://github.com/mykhailo-wdev/music-app)
+
+**Full-stack music player built with Vue 3, PHP, MySQL and Docker.** Search runs through the Jamendo API.
+
+- Player, playlists and favorites in Vue 3
+- PHP REST API with JWT authentication
+- Email verification and password reset
+- Front end, API and database run in Docker Compose
+
+`Vue 3` `Vuex` `PHP` `MySQL` `JWT` `Docker`
+
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://github.com/mykhailo-wdev/mount"><img src="assets/mounty.jpg" alt="Mounty home page with a Carpathian landscape"></a>
       <h3><a href="https://github.com/mykhailo-wdev/mount">Mounty</a></h3>
       <p>Bilingual website for a Carpathian travel service, built on a custom WordPress theme. Docker starts the site with a ready-made database.</p>
       <p><code>WordPress</code> <code>PHP</code> <code>MySQL</code> <code>GSAP</code> <code>Webpack</code> <code>Docker</code></p>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://github.com/mykhailo-wdev/iceland-animation"><img src="assets/iceland.jpg" alt="Plane flying across the screen and revealing an Icelandic valley"></a>
       <h3><a href="https://github.com/mykhailo-wdev/iceland-animation">Iceland Animation</a></h3>
       <p>Landing page where a plane reveals the scene as you scroll, built without an animation library. <a href="https://mykhailo-wdev.github.io/iceland-animation/"><b>Live demo</b></a></p>
       <p><code>Vue 3</code> <code>TypeScript</code> <code>SCSS</code> <code>Vite</code></p>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://github.com/mykhailo-wdev/admin-recipes"><img src="assets/recipes.jpg" alt="Recipe table in the admin panel"></a>
       <h3><a href="https://github.com/mykhailo-wdev/admin-recipes">Recipes Admin</a></h3>
       <p>Admin panel interface with a recipe table and an editing form, using data from TheMealDB API.</p>
       <p><code>Vue 3</code> <code>Pinia</code> <code>Vue Router</code> <code>Element Plus</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/mykhailo-wdev/music-app">Music App</a></h3>
-      <p>Full-stack music player with search through the Jamendo API.</p>
-      <ul>
-        <li>Player, playlists and favorites in Vue 3</li>
-        <li>PHP REST API with JWT authentication</li>
-        <li>Email verification and password reset</li>
-        <li>Front end, API and database run in Docker Compose</li>
-      </ul>
-      <p><code>Vue 3</code> <code>Vuex</code> <code>PHP</code> <code>MySQL</code> <code>JWT</code> <code>Docker</code></p>
     </td>
   </tr>
 </table>
