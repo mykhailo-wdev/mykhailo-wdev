@@ -44,6 +44,18 @@
 
 `Vue 3` `Vuex` `PHP` `MySQL` `JWT` `Docker`
 
+### [File Scanner](https://github.com/mykhailo-wdev/file-scanner-app)
+
+**Free desktop app for Mac and Windows that checks a file before you open it.** It shows whether anything inside can run by itself, where it is and what it can do. [**Download**](https://github.com/mykhailo-wdev/file-scanner-app/releases/latest)
+
+<a href="https://github.com/mykhailo-wdev/file-scanner-app"><img src="assets/file-scanner.jpg" width="640" alt="File Scanner warning about a dangerous document inside an archive"></a>
+
+- Checks archives, documents, emails and web pages
+- Works offline and never runs or changes the files it checks
+- Interface in seven languages, including Arabic
+
+`Vue` `Python` `pywebview` `YARA-X` `PyInstaller`
+
 <table>
   <tr>
     <td width="33%" valign="top">
